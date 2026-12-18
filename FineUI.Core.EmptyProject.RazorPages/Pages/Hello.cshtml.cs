@@ -16,7 +16,7 @@ namespace FineUI.Core.EmptyProject.RazorPages.Pages
 
         public IActionResult OnPostBtnHello_Click()
         {
-            Alert.Show("你好 FineUI！", MessageBoxIcon.Warning);
+            Alert.Show("你好 FineUI！", MessageBoxKind.Warning);
 
             return UIHelper.Result();
         }
